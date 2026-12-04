@@ -1,0 +1,14 @@
+name: countdown_timer
+description: عداد تنازلي من 50 ثانية إلى 0
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.4.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
